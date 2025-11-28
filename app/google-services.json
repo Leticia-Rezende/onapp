@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "400775457366",
+    "project_id": "urbanize-ae8a3",
+    "storage_bucket": "urbanize-ae8a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:400775457366:android:0e69acfbab70764e49e9f7",
+        "android_client_info": {
+          "package_name": "dird"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPAVDiz2X02gyKVqPOp7OMJDobdrCGi6U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

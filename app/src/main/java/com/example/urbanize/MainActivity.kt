@@ -7,6 +7,8 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Chat
+import androidx.compose.material.icons.filled.ChatBubble
+import androidx.compose.material.icons.filled.ChatBubbleOutline
 import androidx.compose.material.icons.filled.MedicalInformation
 import androidx.compose.material.icons.filled.Medication
 import androidx.compose.material.icons.filled.Pets
@@ -53,7 +55,7 @@ fun HomeScreen() {
                     BottomNavItem("Animais", Icons.Filled.Pets),
                     BottomNavItem("Doenças", Icons.Filled.MedicalInformation),
                     BottomNavItem("Medicação", Icons.Filled.Medication),
-                    BottomNavItem("Bate-Papo", Icons.Filled.Chat)
+                    BottomNavItem("Bate-Papo", Icons.Filled.ChatBubble)
                 )
 
                 var selectedItemIndex by rememberSaveable { mutableStateOf(0) }
