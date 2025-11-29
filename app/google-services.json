@@ -1,21 +1,21 @@
 {
   "project_info": {
-    "project_number": "400775457366",
-    "project_id": "urbanize-ae8a3",
-    "storage_bucket": "urbanize-ae8a3.firebasestorage.app"
+    "project_number": "700130768242",
+    "project_id": "fir-autentication-ee800",
+    "storage_bucket": "fir-autentication-ee800.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:400775457366:android:0e69acfbab70764e49e9f7",
+        "mobilesdk_app_id": "1:700130768242:android:a5a70792b494ad7a34d9eb",
         "android_client_info": {
-          "package_name": "dird"
+          "package_name": "com.example.urbanize"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyCPAVDiz2X02gyKVqPOp7OMJDobdrCGi6U"
+          "current_key": "AIzaSyBMjGQS5qMkZKfrrta3i-sEv2nO4KInSoU"
         }
       ],
       "services": {
